@@ -1,61 +1,44 @@
-# Olá, eu sou Mark Leite Sá! 👋
+<div align="center">
 
-**Estudante de Sistemas de Informação na UFLA | Desenvolvimento Full Stack**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0D9488&height=180&section=header&text=Mark%20S%C3%A1&fontSize=48&fontColor=FFFFFF&fontAlignY=40" alt="Mark Sá" />
 
-📍 Lavras, MG, Brasil · 🎓 Previsão de conclusão: 2028/1
+**Sistemas de Informação · UFLA · Full Stack Development**
 
-## Sobre mim
+Estudante de tecnologia, explorando o desenvolvimento de aplicações web<br>
+e transformando ideias em projetos enquanto aprendo.
 
-Sou estudante da Universidade Federal de Lavras e estou construindo minha trajetória na área de desenvolvimento de software. Tenho interesse em criar aplicações web que resolvam problemas reais, desde a interface até a lógica de negócio e o banco de dados.
+📍 Lavras, Minas Gerais, Brasil
 
-Minha experiência em programação vem de projetos pessoais e acadêmicos. Atualmente, busco aprofundar meus conhecimentos e uma oportunidade de estágio ou posição júnior em desenvolvimento Full Stack.
+<a href="mailto:markleite113@gmail.com"><img src="https://img.shields.io/badge/markleite113%40gmail.com-0F766E?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
 
-Também fui Diretor de Vendas na UFLA Júnior, onde liderei uma equipe de seis pessoas durante um semestre.
+</div>
 
-## Projetos em destaque
+<br>
 
-| Projeto | Descrição | Tecnologias |
-| :--- | :--- | :--- |
-| [VALUE / LeadPym](https://github.com/markesapucai/value_leadpym) | Projeto pessoal do qual sou o principal desenvolvedor. Plataforma de gestão financeira para pequenas empresas, com importação e categorização de extratos, DRE e dashboards. | Python, Flask, React, PostgreSQL, Pandas |
-| [Pluvia](https://github.com/AugustoFernandesc/pluvia) | Projeto acadêmico em equipe para monitoramento e análise de riscos de alagamentos urbanos. Atuei nos microsserviços de Risco e Análise. | NestJS, TypeScript, FastAPI, PostgreSQL, RabbitMQ, Docker, Kubernetes |
-| [Plataforma de Currículos](https://curriculo.curriculos.workers.dev/cadastro) | Aplicação web para cadastro e divulgação de perfis profissionais de estudantes, com autenticação, busca pública e upload de imagens. | React, TypeScript, Tailwind CSS, Supabase |
+### `</>` Tech stack
 
-## Tecnologias e ferramentas
+Tecnologias que venho explorando em projetos pessoais e acadêmicos.
 
-Tecnologias com as quais tive contato prático durante meus projetos, em diferentes níveis de aprendizado.
+<div align="center">
 
-**Linguagens**
+<sub><b>Frontend</b></sub>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
+<img src="https://skillicons.dev/icons?i=js,ts,react,html,css,tailwind" alt="JavaScript, TypeScript, React, HTML, CSS e Tailwind" />
 
-**Frontend e backend**
+<br>
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-333333?style=flat-square&logo=flask&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+<sub><b>Backend & Database</b></sub>
 
-**Dados e ferramentas**
+<img src="https://skillicons.dev/icons?i=python,flask,fastapi,nestjs,postgres,supabase" alt="Python, Flask, FastAPI, NestJS, PostgreSQL e Supabase" />
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-16865C?style=flat-square&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<br>
 
-**Conhecimentos introdutórios:** microsserviços, RabbitMQ, Kubernetes e integração de inteligência artificial.
+<sub><b>Tools & Infrastructure</b></sub>
 
-## Atualmente
+<img src="https://skillicons.dev/icons?i=git,github,docker,rabbitmq,kubernetes" alt="Git, GitHub, Docker, RabbitMQ e Kubernetes" />
 
-- Aprofundando meus conhecimentos em desenvolvimento Full Stack e APIs REST.
-- Estudando bancos de dados e arquitetura de software.
-- Aberto a oportunidades de estágio e desenvolvimento júnior.
+</div>
 
-## Contato
+<br>
 
-[GitHub](https://github.com/markesapucai)
-
-Português nativo · Inglês intermediário
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0D9488&height=80&section=footer" alt="" />
